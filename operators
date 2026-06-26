@@ -1,0 +1,194 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "88c986e7-17ba-4e28-898c-221fc355010e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter a value: 2\n",
+      "enter a value: 4\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "sum: 6\n",
+      "sub: -2\n",
+      "mul: 8\n",
+      "div: 0.5\n",
+      "div: 0\n",
+      "a**b: 16\n",
+      "madulo: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "# basic operators\n",
+    "a=int(input(\"enter a value:\"))\n",
+    "b=int(input(\"enter a value:\"))\n",
+    "print(\"sum:\",a+b)\n",
+    "print(\"sub:\",a-b)\n",
+    "print(\"mul:\",a*b)\n",
+    "print(\"div:\",a/b)\n",
+    "print(\"div:\",a//b)\n",
+    "print(\"a**b:\",a**b)\n",
+    "print(\"madulo:\",a%b)\n",
+    "\n",
+    "      "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "8a3c3272-9dc5-4cb9-8722-7b426538a48f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "False\n",
+      "True\n",
+      "False\n",
+      "True\n",
+      "False\n",
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=4\n",
+    "b=9\n",
+    "\n",
+    "print(a > b)\n",
+    "print(a < b)\n",
+    "print(a == b)\n",
+    "print(a != b)\n",
+    "print(a >= b)\n",
+    "print(a <= b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "cd7a692d-77e1-4e09-9192-8a3713bb28f4",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "False\n",
+      "True\n",
+      "False\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = True\n",
+    "b = False\n",
+    "print(a and b)\n",
+    "print(a or b)\n",
+    "print(not a)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "bf565d3a-c47d-47f1-b212-7080c99b845e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "0\n",
+      "24\n",
+      "-17\n",
+      "24\n",
+      "4\n",
+      "64\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 16\n",
+    "b = 8\n",
+    "\n",
+    "print(a & b)\n",
+    "print(a | b)\n",
+    "print(~a)\n",
+    "print(a ^ b)\n",
+    "print(a >> 2)\n",
+    "print(a << 2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "9e939e43-15ca-4a7c-942d-ef05e8a0b27b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "5\n",
+      "10\n",
+      "5\n",
+      "25\n",
+      "800\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 5\n",
+    "b = a\n",
+    "print(b)\n",
+    "b += a\n",
+    "print(b)\n",
+    "b -= a\n",
+    "print(b)\n",
+    "b *= a\n",
+    "print(b)\n",
+    "b <<= a\n",
+    "print(b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "84e481a2-7d00-4c10-b8c8-02e9bde700dc",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
