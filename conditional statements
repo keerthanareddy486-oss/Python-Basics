@@ -1,0 +1,274 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "796c225a-1908-45c9-9bbb-6bc317888403",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter a number 5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "positive\n"
+     ]
+    }
+   ],
+   "source": [
+    "number=int(input(\"enter a number\"))\n",
+    "if number>0:\n",
+    "    print(\"positive\")\n",
+    "else:\n",
+    "    print(\"negative\")\n",
+    "           "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "5eabbde6-0bf2-4108-8d8b-1e8adb9b6289",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter a number 5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "odd\n"
+     ]
+    }
+   ],
+   "source": [
+    "n=int(input(\"enter a number\"))\n",
+    "if n%2==0:\n",
+    "    print(\"even\")\n",
+    "else:\n",
+    "    print(\"odd\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "39b64441-89d3-4ac3-a383-7e383f703c01",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter a value 5\n",
+      "enter b balue 8\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "a is less tha b\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=int(input(\"enter a value\"))\n",
+    "b=int(input(\"enter b balue\"))\n",
+    "if a>b:\n",
+    "    print(\"a is greater\")\n",
+    "else:\n",
+    "    print(\"a is less tha b\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "4289e1a9-26b6-4017-bb67-1c87a543f6c5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "greater\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=2\n",
+    "b=4\n",
+    "c=1\n",
+    "if a>b:\n",
+    "    print(\" greater\")\n",
+    "elif a>c:\n",
+    "    print(\"greater\")\n",
+    "else:\n",
+    "    print(\"not\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "353af3f7-ee6d-4d6a-88ec-d128b5a14ec0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "check eligible to vote or not 17\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "not eligible\n"
+     ]
+    }
+   ],
+   "source": [
+    "age=int(input(\"check eligible to vote or not\"))\n",
+    "if age>=18:\n",
+    "        print(\"eligible\")\n",
+    "else:\n",
+    "    print(\"not eligible\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "593118e8-7d89-436b-96cd-16dd0d26c735",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "check leapyear or not 2024\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "leap\n"
+     ]
+    }
+   ],
+   "source": [
+    "year=int(input(\"check leapyear or not\"))\n",
+    "if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):\n",
+    "    print(\"leap\")\n",
+    "else:\n",
+    "    print(\"not\")\n",
+    "         "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "1ce300dd-4f41-4f87-8167-c2701d69a8f8",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter marks:  86\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Grade B\n"
+     ]
+    }
+   ],
+   "source": [
+    "marks = int(input(\"Enter marks: \"))\n",
+    "\n",
+    "if marks >= 90:\n",
+    "    print(\"Grade A\")\n",
+    "elif marks >= 80:\n",
+    "    print(\"Grade B\")\n",
+    "elif marks >= 70:\n",
+    "    print(\"Grade C\")\n",
+    "elif marks >= 60:\n",
+    "    print(\"Grade D\")\n",
+    "else:\n",
+    "    print(\"Fail\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "0e332b55-9d52-4680-ba23-4fcab6abfc0a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter a character:  o\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Vowel\n"
+     ]
+    }
+   ],
+   "source": [
+    "ch = input(\"Enter a character: \")\n",
+    "\n",
+    "if ch == 'a' or ch == 'e' or ch == 'i' or ch == 'o' or ch == 'u':\n",
+    "    print(\"Vowel\")\n",
+    "else:\n",
+    "    print(\"Consonant\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "bb66313e-8046-4b7d-9b85-5f0071b00c54",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
